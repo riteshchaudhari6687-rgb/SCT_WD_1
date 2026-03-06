@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background: transparent;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.navbar.scrolled {
+    background: #222;
+    color: white;
+}
+
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    background: #ff4d4d;
+    color: #fff;
+    border-radius: 4px;
+}
+
+
+.section {
+    height: 100vh;
+    padding-top: 80px;
+    padding-left: 25px;
+}
+
+.home {
+    background: #333;
+    color: rgb(238, 209, 209);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section h2 {
+    margin-bottom: 10px;
+}
+
+.email-link {
+    color: rgb(163, 228, 23);
+    text-decoration: none;
+}
+
+.email-link:hover {
+    color: rgb(0, 255, 191);
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+
+}
+
+#services {
+    background-color: bisque;
+}
